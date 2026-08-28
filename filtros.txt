@@ -3,7 +3,7 @@
 ! Description: Filtros para uBlock Origin & AdGuard AdBlocker
 ! Homepage: https://github.com/byjrg/adblock/tree/main
 ! License: MIT; https://github.com/byjrg/adblock/tree/main
-! Version: 26.08.13
+! Version: 26.08.28
 
 ! 2021-03-15 https://www.youtube.com
 www.youtube.com##.ytp-ce-covering-overlay
@@ -671,3 +671,10 @@ www.mundodeportivo.com##.video-inline
 
 ! 13 ago 2026 https://as.com
 as.com##.ad-e2
+
+! 19 ago 2026 https://player.tdtchannels.com
+player.tdtchannels.com##.AdSlot-module__NrQACa__card
+
+! 20 ago 2026 https://www.eldesmarque.com
+www.eldesmarque.com###CONTAINER_BOARDS > astro-island
+www.eldesmarque.com##.image._billboard_mcpca_5
