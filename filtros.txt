@@ -5,439 +5,179 @@
 ! License: MIT; https://github.com/byjrg/adblock/tree/main
 ! Version: 26.12.12
 
-! 2021-03-15 https://www.youtube.com
+! 15 mar 2021 https://www.youtube.com
 www.youtube.com##.ytp-ce-covering-overlay
-www.youtube.com##.ytp-ce-element-show.ytp-ce-size-1280
+www.youtube.com##.ytp-ce-element
 www.youtube.com##.ytp-chrome-top-buttons
 
-! 2021-03-16 https://web.additioapp.com
+! 16 mar 2021 https://web.additioapp.com
 web.additioapp.com##.hsds-beacon
 
-! 2021-03-18 https://www.elmundo.es
+! 18 mar 2021 https://www.elmundo.es
 www.elmundo.es##.premium.banda_suscripcion
-www.elmundo.es##.ue-c-article__premium
 www.elmundo.es##.ue-c-cover-content__comments
 
-! 2021-03-18 https://elpais.com
-elpais.com##.comments_link
-
-! 2021-03-18 https://www.last.fm
+! 18 mar 2021 https://www.last.fm
 www.last.fm##.player-bar-inner-wrap
 www.last.fm##.mpu-subscription-upsell--mpu
 
-! 2021-03-18 https://www.youtube.com
+! 18 mar 2021 https://www.youtube.com
 www.youtube.com###country-code
 
-! 2021-03-20 https://www.marca.com
-www.marca.com##.mod-comments
-www.marca.com##.ue-scoreboard-ad-scoreboard
-www.marca.com##.banda_suscripcion
-www.marca.com##.tools-corporative-subscription
-
-! 2021-04-05 https://flickr.com
+! 5 abr 2021 https://flickr.com
 flickr.com##.facade-of-protection-zoom
 
-! 2021-04-12 https://www.youtube.com
+! 12 abr 2021 https://www.youtube.com
 www.youtube.com###clarify-box
 
-! 2021-04-14 https://www.strikeout.nu
-www.strikeout.im##.text-center.h-100.w-100
-
-! 2021-04-14 https://weibo.com
-weibo.com##.clearfix.tips_warn.W_tips
-
-! 2021-04-16 https://www.lne.es
-www.lne.es##.no-baldomero.commercial-up-full
-
-! 2021-04-23 https://www.lne.es
-www.lne.es##.breaking-news
-
-! 2021-04-23 https://www.elmundo.es
-www.elmundo.es##.ue-c-subscription-ad
-www.elmundo.es##.servicios_vwo.ue-l-cover-grid
-
-! 2021-04-23 https://blogs.elconfidencial.com
-blogs.elconfidencial.com##.skinRevenue
-
-! 2021-04-24 https://okdiario.com
+! 24 abr 2021 https://okdiario.com
 okdiario.com##.publicidad
-okdiario.com##.support_button
 okdiario.com##.socios-okclub
 
-! 2021-05-23 https://www.tumblr.com
-www.tumblr.com##.site-notification-security-checkup.site-notification
-
-! 2021-05-30 https://www.scmp.com
-www.scmp.com###credential_picker_container
-
-! 2021-06-04 https://www.lne.es
-www.lne.es##.no-baldomero.ad
-
-! 2021-06-10 https://www.lne.es
-www.lne.es##.sk--sponsored-by
-www.lne.es##.sk--offered-by
-
-! 2021-06-19 https://elpais.com
-elpais.com##.justify_end.align_items_center.flex.tablet_3.desktop_4.col
-elpais.com##.header_user
-
-! 2021-06-20 https://www.genbeta.com
+! 20 jun 2021 https://www.genbeta.com
 www.genbeta.com##.section-newsletter
 www.genbeta.com##.home-video-stream-container
 
-! 2021-07-09 https://www.marca.com
-www.marca.com##.branded-content
-
-! 2021-07-29 https://www.genbeta.com
-www.genbeta.com##.article-asset-normal.video-boost-container
-
-! 2021-07-30 https://es.mydramalist.com
-es.mydramalist.com##.is-desktop.spnsr-flex-2130
-
-! 2021-08-25 https://www.leparisien.fr
-www.leparisien.fr##.fixed-size-ad
-
-! 2021-09-08 https://es.mydramalist.com
-es.mydramalist.com##.no-gutter.spnsr-row
-es.mydramalist.com##.is-desktop
-es.mydramalist.com##.spnsr
-
-! 2021-09-30 https://mydramalist.com
-mydramalist.com##.btn-block.white.btn-amazon.btn-sm.btn
-
-! 2021-10-25 http://kshow123.net
-||kshow123.net/logo.png$image
-
-! 2021-11-02 https://elpais.com
+! 2 nov 2021 https://elpais.com
 elpais.com##.ad
 
-! 2021-11-04 https://www.mundoplus.tv
-www.mundoplus.tv###skyscraper
-
-! 2021-11-10 https://flickr.com
+! 10 nov 2021 https://flickr.com
 flickr.com##.moola-search-view
 
-! 2021-12-18 https://weibo.com
-weibo.com##.TipsAd_bottomGap_1P4hW
-
-! 2021-12-25 https://elpais.com
+! 25 dic 2021 https://elpais.com
 elpais.com##button.btn-u
-elpais.com##.b-bra
 
-! 2021-12-29 https://goplay.pw
-goplay.pw##widgetbot-crate
-
-! 2022-04-23 https://elpais.com
-elpais.com##.w-cta
+! 23 abr 2022 https://elpais.com
 elpais.com##._df.x_u
-elpais.com##.icon_elpais_ico
 
-! 2022-06-14 https://as.com
+! 14 jun 2022 https://as.com
 as.com##.ad
-as.com##.area--stories
-as.com##.wdt-radio
-as.com##.cta-apts-wr
 
-! 2022-06-17 http://osen.mt.co.kr
-osen.mt.co.kr##.galleryTopBox
-
-! 2022-08-23 https://best.aliexpress.com
-best.aliexpress.com##div:nth-of-type(9)
-
-! 2022-08-30 https://www.last.fm
+! 30 ago 2022 https://www.last.fm
 www.last.fm##.buffer-2
 www.last.fm##.listening-report-promo--month
-www.last.fm##.user-dashboard--flex.user-dashboard-col.col-sm-4
 
-! 2022-09-02 https://www.last.fm
-www.last.fm##.features-footer-items
-
-! 2022-09-07 https://www.xatakamovil.com
-www.xatakamovil.com##.base-asset-video
-
-! 2022-09-08 https://www.flightradar24.com
+! 8 sept 2022 https://www.flightradar24.com
 www.flightradar24.com##.upgrade-button
 
-! 2022-09-12 https://www.marca.com
-www.marca.com##.main-highlight-radio
-
-! 2022-09-27 https://es.wikipedia.org
+! 27 sept 2022 https://es.wikipedia.org
 es.wikipedia.org###siteNotice
 
-! 2022-09-29 https://www.marca.com
+! 29 sept 2022 https://www.marca.com
 www.marca.com##.ue-c-cover-content--is-branded
 
-! 2022-09-30 https://as.com
-as.com##.nwl
-
-! 2022-10-17 https://mdpr.jp
+! 17 oct 2022 https://mdpr.jp
 ||img-mdpr.freetls.fastly.net/common/web/common/img_protect.png$image
 
-! 2022-10-17 https://www.atresplayer.com
+! 17 oct 2022 https://www.atresplayer.com
 ||statics.atresmedia.com/atresplayer/assets/web/images/player/mosca.png$image
 
-! 2022-10-23 https://www.mundoplus.tv
-www.mundoplus.tv##.adsbygoogle
-www.mundoplus.tv###wrap > .adsbygoogle
-
-! 2022-10-23 https://gezip.net
-gezip.net##.at-main.at-col.col-md-9 > .adsbygoogle
-
-! 2022-10-25 http://yjtv365.com
-yjtv365.com##.main-latest
-
-! 2022-11-01 https://www.elmundo.es
+! 1 nov 2022 https://www.elmundo.es
 www.elmundo.es##.ue-c-video-player-frame--pip.ue-c-video-player-frame
 
-! 2022-11-01 https://www.marca.com
+! 1 nov 2022 https://www.marca.com
 www.marca.com##.ue-c-video-player-frame--pip.ue-c-video-player-frame
 www.marca.com##.ue-c-cover-content__comments
 
-! 2022-11-02 https://www.sofascore.com
-www.sofascore.com##.cxFYip.sc-hLBbgP
-www.sofascore.com##.eSTxMM.sc-hLBbgP
-www.sofascore.com##.fYeeIP.sc-hLBbgP
-www.sofascore.com##.cTyvXk.sc-hLBbgP
-www.sofascore.com##.qfXKH.sc-hLBbgP
-www.sofascore.com##.eHLrgj.sc-hLBbgP
-
-! 2022-11-02 https://as.com
-as.com##.spr--bmw.spr-by--bc.spr-by
-
-! 2022-11-03 https://jjtv.kr
-jjtv.kr###fboardlist > .adsbygoogle
-
-! 2022-11-03 https://www.mundodeportivo.com
+! 3 nov 2022 https://www.mundodeportivo.com
 www.mundodeportivo.com###gg-alert
-www.mundodeportivo.com##.subscription
 
-! 2022-11-03 https://sfntv.xyz
-sfntv.xyz##.chatbro_header_rotare_to_bottom.chatbro_movable_chat.chatbro_minimized_chat
-
-! 2022-11-06 https://www.sofascore.com
-www.sofascore.com##.kahACT.sc-eDWCr
-www.sofascore.com##.fbSWpy.sc-cabffeca-2.fOCbiM.sc-hLBbgP > .duabap.sc-c44c026a-0.eDyocQ.sc-hLBbgP
-
-! 2022-11-09 https://crytonep.github.io
-crytonep.github.io##.alert
-
-! 2022-11-11 https://www.tiktok.com
-www.tiktok.com##.tiktok-1vrbodl-DivPromotionContainer
-
-! 2022-12-07 https://www.youtube.com
+! 7 dic 2022 https://www.youtube.com
 www.youtube.com###premium-upsell-link
 
-! 2022-12-09 https://www.lavozdeasturias.es
-www.lavozdeasturias.es##.usuarioAnonimo.no-visible
-
-! 2022-12-12 https://www.relevo.com
-www.relevo.com##.advertising
-
-! 2022-12-13 https://myanimelist.net
+! 13 dic 2022 https://myanimelist.net
 myanimelist.net##.btn-mal-service
 
-! 2022-12-14 https://as.com
+! 14 dic 2022 https://as.com
 as.com##.spr-by
 
-! 2022-12-25 http://sang007.com
-sang007.com##.main-latest
-
-! 2022-12-25 https://myanimelist.net
+! 25 dic 2022 https://myanimelist.net
 myanimelist.net##.malicon-streaming.malicon
 myanimelist.net##.icon-gift
 
-! 2022-12-25 https://www.instagram.com
-www.instagram.com##._aato._aagu > ._aagw
-
-! 2022-12-29 https://www.dieselogasolina.com
+! 29 dic 2022 https://www.dieselogasolina.com
 www.dieselogasolina.com###cookie_consent_layer
 
-! 2023-01-07 https://www.instagram.com
+! 7 ene 2023 https://www.instagram.com
 www.instagram.com##article div:has-text(/Sponsored/i):upward(article):style(border:5px dotted yellow !important; width:50% !important)
 
-! 2023-01-11 https://www.filmaffinity.com
+! 11 ene 2023 https://www.filmaffinity.com
 www.filmaffinity.com##.adver-wrapper
 
-! 2023-02-06 https://www.tumblr.com
-www.tumblr.com##.xkit-drafts-plus-publish
-www.tumblr.com##.xkit-drafts-plus-edit
-
-! 2023-02-16 https://www.lne.es
-www.lne.es##.new__tag
-www.lne.es##a.btn-header-premium
-www.lne.es###block-zero-branded-2
-www.lne.es##.branded-grouping
-www.lne.es##[src="/assets/images/premium/circle-plus.svg"]
-www.lne.es##.grp__header__sponsorship
-www.lne.es##.grp--branded-style
-
-! 2023-02-28 https://www.elmundo.es
-www.elmundo.es##.pn-subscription-wrapper
-
-! 2023-03-02 https://yaytext.com
+! 2 mar 2023 https://yaytext.com
 yaytext.com##.section.title_section
 
-! 2023-03-10 https://www.larazon.es
-www.larazon.es##.advertising.container
+! 10 mar 2023 https://www.larazon.es
 www.larazon.es##.advertising
 
-! 2023-03-11 https://www.theguardian.com
+! 11 mar 2023 https://www.theguardian.com
 www.theguardian.com##.ad-slot-container
 www.theguardian.com##.top-banner-ad-container
 
-! 2023-03-14 https://imgur.com
+! 14 mar 2023 https://imgur.com
 imgur.com##.Gallery-Sidebar
 imgur.com##.Gallery-Content-BottomAd
-imgur.com##.CommentsList
-imgur.com##.BottomAd-container
 imgur.com##.BottomRecirc
 imgur.com##.Footer-wrapper
-imgur.com##.GalleryVote-accoladesAnimate
 imgur.com##.Navigation-Container
-imgur.com##.Button.EmeraldButton
 
-! 2023-03-17 https://www.cuatro.com
-www.cuatro.com##.watermarks__wrapper-1FZ2
-
-! 2023-03-22 https://x.com
-x.com##.tmd-down.tmd-img
-
-! 2023-03-24 https://cruzroja-lms.cclearning.accenture.com
-cruzroja-lms.cclearning.accenture.com###section-0 > .content > .summary
-
-! 2023-03-31 https://bard.google.com
-bard.google.com##.user-icon
-
-! 2023-04-12 https://www.google.com
+! 12 abr 2023 https://www.google.com
 www.google.com##.M8H8pb
 
-! 2023-04-12 
+! 12 abr 2023
 ||accounts.google.com/gsi/*$xhr,script,3p
 
-! 2023-04-18 https://www.twitch.tv
+! 18 abr 2023 https://www.twitch.tv
 www.twitch.tv##.video-preview-card-restriction
 
-! 2023-04-24 https://www.atresplayer.com
-www.atresplayer.com##.style__StyledAdBlocker-sc-172oy2y-0
-
-! 2023-06-19 https://www.youtube.com
-www.youtube.com##.style-default.ytd-masthead.style-scope
-
-! 2023-07-17 https://www.bilibili.tv
+! 17 jul 2023 https://www.bilibili.tv
 www.bilibili.tv##.ip-watermark
 
-! 2023-08-22 https://as.com
+! 22 ago 2023 https://as.com
 as.com##.w_bsc.bscy
 
-! 2023-08-30 https://www.lne.es
-www.lne.es###pmMarketing_1
-
-! 2023-09-01 https://discord.com
-discord.com##.buttons-uaqb-5 > .grow-2T4nbg.colorBrand-2M3O3N.lookBlank-FgPMy6.button-ejjZWC
-discord.com##li.container-32HW5s.channel-1Shao0:nth-of-type(2)
-
-! 2023-10-25 https://www.youtube.com
+! 25 oct 2023 https://www.youtube.com
 www.youtube.com###voice-search-button
 
-! 2023-10-26 https://discord.com
-discord.com##.buttons_ce5b56 > .grow__4c8a4.colorBrand_b2253e.lookBlank__7ca0a.button_afdfd9
-
-! 2023-11-05 https://www.google.com
+! 5 nov 2023 https://www.google.com
 www.google.com###before-appbar
 
-! 2023-11-05 https://www.mirror.co.uk
-www.mirror.co.uk##.ad-placeholder
-
-! 2023-11-05 https://www.thesun.co.uk
-www.thesun.co.uk##.widget_thesun_dfp_ad_widget
-
-! 2023-11-22 https://www.youtube.com
-youtube.com##+js(nano-stb, resolve(1), *, 0.001)
-youtube.com##+js(set, yt.config_.EXPERIMENT_FLAGS.web_enable_ab_rsp_cl, false)
-
-! 2023-11-26 https://elpais.com
+! 26 nov 2023 https://elpais.com
 elpais.com##._pr.c_t_i-s
 
-! 2023-11-26 https://www.lne.es
-www.lne.es##.header--claim
-
-! 2023-11-28 https://www.atresplayer.com
+! 28 nov 2023 https://www.atresplayer.com
 ||statics.atresmedia.com/atresplayer/assets/web/images/player/wide-mosca.png$image
 
-! 2023-12-13 https://www.lne.es
-www.lne.es##.sponsorship
-
-! 2023-12-16 https://playdede.us
-playdede.us##[href^="https://vario.tv/"]
-
-! 2023-12-21 https://www.sport.es
+! 21 dic 2023 https://www.sport.es
 www.sport.es##.ft-ad
 www.sport.es##._mo_recs_tpi
 www.sport.es##.footer-mediaBottom
 
-! 2023-12-21 https://goplay.pw
-goplay.pw###indexannouncementhead
-
-! 2023-12-23 https://www.elmundo.es
-www.elmundo.es##.ue-c-ad__inner
-
-! 2023-12-25 https://elpais.com
+! 25 dic 2023 https://elpais.com
 elpais.com##._dib
 
-! 2023-12-28 https://discord.com
+! 28 dic 2023 https://discord.com
 discord.com##[href*="/store"]
 discord.com##[href*="/shop"]
 
-! 2023-12-30 https://www.lequipe.fr
+! 30 dic 2023 https://www.lequipe.fr
 www.lequipe.fr##.AmPlaceholder
 
-! 2023-12-21 https://www.sport.es
-www.sport.es##.ft-ad
-www.sport.es##._mo_recs_tpi
-www.sport.es##.footer-mediaBottom
-
-! 2024-01-01 https://www.bbc.com
-www.bbc.com##.leaderboard-ad-placeholder
+! 1 ene 2024 https://www.bbc.com
 www.bbc.com##.dotcom-ad
 
-! 2024-01-01 https://www.thesun.co.uk
+! 1 ene 2024 https://www.thesun.co.uk
 www.thesun.co.uk##.advert-wrapper
 
-! 2024-01-04 https://viajes.nationalgeographic.com.es
-viajes.nationalgeographic.com.es##.slide-ad
-
-! 2024-01-04 https://www.lavozdeasturias.es
-www.lavozdeasturias.es##.stickyVocento
-
-! 2024-01-07 https://www.lne.es
-www.lne.es##.wneomotoro
-
-! 2024-01-11 https://x.com
+! 11 ene 2024 https://x.com
 x.com##[href*="https://help.x.com/forms/dsa/report?"]
+x.com##[href*="/i/communitynotes"]
+x.com##[href*="/i/spaces/start"]
 
-! 2024-02-02 https://es.scribd.com
-es.scribd.com##.promo_div
-
-! 2024-02-09 https://www.rtpa.es
-www.rtpa.es##.padding-t-20
-www.rtpa.es##.padding-t-30
-
-! 2024-02-27 https://www.youtube.com
-www.youtube.com##ytd-reel-shelf-renderer
-
-! 2024-03-11 https://www.lavozdeasturias.es
+! 11 mar 2024 https://www.lavozdeasturias.es
 www.lavozdeasturias.es##.adpos
 www.lavozdeasturias.es##.box_urgente
 www.lavozdeasturias.es##.art-cl-patrocinio
-
-! 2024-04-18 https://teditv.telecable.es
-teditv.telecable.es##li.cursor-pointer.hovered-element.statusChannel-overlay.ng-isolate-scope.ng-scope.float-left.wrap.book-font-type.secondary-bg-color.live-item
-
-! 2024-01-11 https://x.com
-x.com##[href*="/i/communitynotes"]
-
-! 2024-01-11 https://x.com
-x.com##[href*="/i/spaces/start"]
 
 ! 31 ago 2024 https://www.marca.com
 www.marca.com##.patrocinio-marcador
@@ -454,13 +194,9 @@ forocoches.com###vbnotices > table.tborder:nth-child(5) > tbody > tr > td.alt1
 ! 17 oct 2024 https://www.lavozdeasturias.es
 www.lavozdeasturias.es##.ad_fixed_h
 
-! remove pink fade from youtube playback progress bar
-youtube.com##.ytp-cairo-refresh-signature-moments .ytp-play-progress:style(background: #FF0000 !important;)
-youtube.com##ytd-thumbnail-overlay-resume-playback-renderer[enable-refresh-signature-moments-web] #progress.ytd-thumbnail-overlay-resume-playback-renderer:style(background: #FF0000 !important;)
-
 ! remove background transparency from youtube title bar
-youtube.com##hmtl, [light]:style(--yt-frosted-glass-desktop: rgba(255, 255, 255, 1.0) !important;)
-youtube.com##hmtl[dark], [dark]:style(--yt-frosted-glass-desktop: rgba(15, 15, 15, 1.0) !important;)
+youtube.com##html[light], [light]:style(--yt-frosted-glass-desktop: rgba(255, 255, 255, 1.0) !important;)
+youtube.com##html[dark], [dark]:style(--yt-frosted-glass-desktop: rgba(15, 15, 15, 1.0) !important;)
 
 ! 5 nov 2024 https://www.youtube.com
 www.youtube.com###panels-full-bleed-container
@@ -469,16 +205,7 @@ www.youtube.com###panels-full-bleed-container
 forocoches.com###notices-container
 forocoches.com###sidebar
 forocoches.com###social-networks
-
-! 7 nov 2024 https://forocoches.com 
-#tbody > tr > td[valign="top"]:has(div[id^="optidigital-adslot-"])
-#@#[align="center"]:has(div[id^="optidigital-adslot-"])
-
-! 12 nov 2024 https://www.reddit.com
-www.reddit.com##.tracking-tight.text-12.text-neutral-content
-
-! 5 dic 2024 https://x.com
-x.com##.r-1xi2sqm.r-zh076v.r-th6na.r-18bvks7.css-175oi2r
+forocoches.com##tbody > tr > td[valign="top"]:has(div[id^="optidigital-adslot-"])
 
 ! 14 dic 2024 https://discord.com
 discord.com##.container_e5a9ed
@@ -490,18 +217,9 @@ www.mundoplus.tv##.td-adspot-title
 ! 9 ene 2025 https://section.blog.naver.com
 section.blog.naver.com##.hot_topic
 
-! 21 ene 2025 https://zanex.lat
-zanex.lat##.embed-button
-
 ! 29 ene 2025 https://vkvideo.ru
 vkvideo.ru###page_bottom_banners_root
 vkvideo.ru##.mv_info_narrow_column
-
-! 29 ene 2025 https://www.youtube.com
-www.youtube.com##+js(nano-stb, resolve(1), *, 0.001)
-
-! 20 feb 2025 https://x.com
-x.com##.r-5wli1b.r-bnwqim.r-1jte41z.r-hvns9x.r-1rtiivn.r-6gpygo.r-173mn98.css-175oi2r
 
 ! 3 mar 2025 https://www.burbuja.info
 www.burbuja.info##.message-signature
@@ -515,9 +233,6 @@ orangetv.orange.es##.fingerprint-container
 ! 15 jun 2025 https://www.dazn.com
 www.dazn.com##.main__player-aside___zkzRP
 
-! 28 jul 2025 https://www.laliga.com
-www.laliga.com##.hNocuU.styled__Disclaimer-sc-1qml4wk-9
-
 ! 28 jul 2025 https://www.lne.es
 www.lne.es##.ft-mol-tapbar
 www.lne.es##.ft-org-cardHome--branded
@@ -528,17 +243,11 @@ www.mundoplus.tv##.banner-rotatorio
 ! 3 ago 2025 https://www.reddit.com
 www.reddit.com##award-button
 
-! 3 ago 2025 https://www.lne.es
-www.lne.es##.ft-org-header-regionales-menu__col-rgt
-
 ! 3 ago 2025 https://www.marca.com
 www.marca.com##.ue-c-ad
-www.marca.com##.tools-header-corporative
 
 ! 3 ago 2025 https://as.com
-as.com##.s__com
 as.com##.ad-tp
-as.com##.w-prod
 
 ! 3 ago 2025 https://www.instagram.com
 www.instagram.com##.xixxii4.x145d82y.x3h4tne.x1nhvcw1.x1oa3qoh.x1qjc9v5.xqjyukv.xdt5ytf.x2lah0s.x1c4vz4f.xryxfnj.x1plvlek.xbiv7yw.x16uus16.x1ga7v0g.x15mokao.x78zum5.xjbqb8w.x9f619.x1c1uobl.x18d9i69.xyri2b.xexx8yu.x1lziwak.xat24cr.x14z9mp.xdj266r.html-div
@@ -546,17 +255,10 @@ www.instagram.com##.xixxii4.x145d82y.x3h4tne.x1nhvcw1.x1oa3qoh.x1qjc9v5.xqjyukv.
 ! 6 ago 2025 https://www.elmundo.es
 www.elmundo.es##.ue-c-ad
 
-! 7 ago 2025 https://biwenger.as.com
-biwenger.as.com##.ng-star-inserted.ng-tns-c3523451268-0
-
-! 7 ago 2025 https://www.lne.es
-www.lne.es##.popup-location
-
 ! 7 ago 2025 https://www.sport.es
 www.sport.es##.popup-location
 
 ! 7 ago 2025 https://www.mundodeportivo.com
-www.mundodeportivo.com##span.content-ad-module
 www.mundodeportivo.com##.hidden-ad
 
 ! 7 ago 2025 https://www.lavozdeasturias.es
@@ -570,24 +272,17 @@ www.redgifs.com##.VerifiedButton
 www.redgifs.com##.PinnedGifs
 www.redgifs.com##.PinButton
 
-! 16 ago 2025 https://jefyilemle.foroactivo.com
-||i.servimg.com/u/f32/19/80/06/53/whatsa10.png$image
-||st.chatango.com/h5/gz/r0610250550/id.html$subdocument
-
 ! 24 ago 2025 https://www.infobierzo.com
 www.infobierzo.com##.row-top-banners.row
-
-! 26 ago 2025 https://mioviedo.com
-mioviedo.com##.ads-wrapper
 
 ! 25 ago 2025 https://music.youtube.com
 music.youtube.com###chips
 
+! 26 ago 2025 https://mioviedo.com
+mioviedo.com##.ads-wrapper
+
 ! 1 sept 2025 https://www.sofascore.com
 www.sofascore.com##.odds-card
-
-! 8 sept 2025 https://killerasturias.com
-killerasturias.com##.justify-content-start.d-flex
 
 ! 9 sept 2025 https://killerasturias.com
 killerasturias.com##.ms-auto.comment-count
@@ -599,12 +294,7 @@ www.weverse.io##.recommended-dm-list-view-_-container
 ! 15 sept 2025 https://www.mundoplus.tv
 www.mundoplus.tv##.news-ticker
 
-! 16 sept 2025 https://www.fotocasa.es
-www.fotocasa.es##.py-md.overflow-hidden.justify-center.bg-main-container.flex
-
 ! 18 nov 2025 https://www.telemadrid.es
-www.telemadrid.es##.ad-holder
-www.telemadrid.es##.card-advertising
 www.telemadrid.es##.share-tool
 
 ! 8 dic 2025 https://www.twinkl.es
@@ -618,12 +308,10 @@ www.sport.es##.ft-mol-tapbar
 
 ! 17 feb 2026 https://www.lne.es
 www.lne.es##.ft-org-masthead__top
+www.lne.es##.ft-mol-ticker
 
 ! 17 feb 2026 https://www.lavozdeasturias.es
 www.lavozdeasturias.es##.btn-inciar-sesion
-
-! 17 feb 2026 https://www.lne.es
-www.lne.es##.ft-mol-ticker
 
 ! 17 feb 2026 https://theobjective.com
 theobjective.com##.tno-article-comments
@@ -656,13 +344,7 @@ www.elcomercio.es##.v-ath__b
 www.elcomercio.es##.v-a-lnk > .v-a-lnk
 www.elcomercio.es##.v-ath--1.v-ath
 
-! 30 jun 2026 https://www.marca.com
-www.marca.com##.ue-c-tournament-group-stages-bar--sponsored
-
 ! 12 jul 2026 https://as.com
-as.com##.w-scho_ad
-as.com##.spr-bc--eslaliga.spr-bc
-as.com##.ad-vtop
 as.com##.spr-bc
 
 ! 31 jul 2026 https://www.mundodeportivo.com
