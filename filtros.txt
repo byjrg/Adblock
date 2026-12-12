@@ -3,7 +3,7 @@
 ! Description: Filtros para uBlock Origin & AdGuard AdBlocker
 ! Homepage: https://github.com/byjrg/adblock/tree/main
 ! License: MIT; https://github.com/byjrg/adblock/tree/main
-! Version: 26.08.28
+! Version: 26.12.12
 
 ! 2021-03-15 https://www.youtube.com
 www.youtube.com##.ytp-ce-covering-overlay
@@ -678,3 +678,20 @@ player.tdtchannels.com##.AdSlot-module__NrQACa__card
 ! 20 ago 2026 https://www.eldesmarque.com
 www.eldesmarque.com###CONTAINER_BOARDS > astro-island
 www.eldesmarque.com##.image._billboard_mcpca_5
+
+! 30 ago 2026 https://www.youtube.com
+www.youtube.com###chat-container
+
+! 31 ago 2026 https://www.instagram.com
+www.instagram.com##li.x11njtxf.x10l6tqk.x1c1uobl.x18d9i69.xyri2b.xexx8yu.x1lziwak.xat24cr.x14z9mp.xdj266r.x5yr21d.xk390pu.xln7xf2.x14e42zd.x1qhh985.x10w94by.x972fbf .x1i10hfl ._aagu > .x13vifvy.x10l6tqk.x1o0tod.xtijo5x.x1ey2m1c
+
+! 31 oct 2026 https://x.com
+x.com##.r-sdzlij.r-d045u9.r-1phboty.r-42olwf.r-eqz5dr.r-6koalj > .r-16y2uox.css-g5y9jx > .r-13qz1uu.r-ipm5af.r-u8s1d.r-lsa89y.r-1777fci.r-1pi2tsx.r-1awozwy.css-g5y9jx
+x.com##.r-sdzlij.r-13qz1uu.r-ipm5af.r-u8s1d.r-1pi2tsx.r-13w96dm.css-g5y9jx
+
+! 31 oct 2026 https://es.wallapop.com
+es.wallapop.com##.Ads__container
+es.wallapop.com##.J07Z4q_ItemDetail__adSlot
+
+! 9 dic 2026 https://www.instagram.com
+www.instagram.com##.x1n2onr6.x1i10hfl ._aagu > .x13vifvy.x10l6tqk.x1o0tod.xtijo5x.x1ey2m1c
